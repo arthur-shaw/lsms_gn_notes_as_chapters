@@ -1,0 +1,16 @@
+project:
+  type: book
+
+book:
+  title: "Guidance notes as chapters"
+  author: "You Don't Know Me"
+  date: "8/28/2026"
+  chapters:
+    - index.qmd
+    - 01_survey_planning.qmd
+    - 07_post-collection_data_processing.qmd
+    - 09_survey_analysis_and_reporting.qmd
+
+format:
+  html:
+    theme: cosmo
